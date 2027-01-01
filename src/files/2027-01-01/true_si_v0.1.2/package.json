@@ -1,0 +1,17 @@
+{
+    "name": "catopalian-nwjs-true-si",
+    "version": "0.1.2",
+    "description": "True Super Intelligence",
+    "main": "CATopalian_NWJS_TRUE_SI.html",
+    "window":
+    {
+        "title": "CATopalian NWJS TRUE SI",
+        "icon": "src/media/textures/icons/catopalian_true_si.png",
+        "width": 1280,
+        "height": 720,
+        "position": "center",
+        "resizable": true,
+        "frame": true
+    },
+    "nodejs": true
+}
